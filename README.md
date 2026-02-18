@@ -28,12 +28,4 @@ JavaScript (Vanilla JS)
 
 The goal of this project is to practice front-end development skills and build a professional-level responsive website that delivers a seamless user experience.
 
-Agar chaho to main:
 
-⭐ Professional README template bana doon
-
-📸 Screenshot section add kar doon
-
-🌍 Live demo section likh doon
-
-🧑‍💻 Portfolio type bana doon
